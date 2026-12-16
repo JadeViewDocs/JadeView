@@ -1,13 +1,18 @@
 {
   "title": "火山视窗平台模块",
   "name": "JadeView_VolModule",
-  "version": "2.4.0",
+  "version": "3.3.0",
   "author": "落雪有声",
   "platform": ["Windows"],
   "chipArch": ["x86", "x64"],
-  "compatibleVersion": "2.0 ~ 2.4",
+  "compatibleVersion": "2.0 ~ 3.3",
   "sdkFilePath": "./SDK",
   "changelog": [
+    {
+      "version": "3.3.0",
+      "updateTime": "2026-12-16",
+      "content": "同步更新v3.3.0版本,更新具体详情参考官网"
+    },
     {
       "version": "2.4.0",
       "updateTime": "2026-08-26",
